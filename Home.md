@@ -56,6 +56,15 @@ Measured and calculated values were then used for KVL, KCL, and power balance ve
 
 ## Discussion
 
-Discussion Question 1: Are the measured currents in agreement with Kirchhoff’s Current Law? 
+### Discussion Question 1: 
 
-Yes, <img width="175" height="30" alt="Screenshot 2026-02-16 220122" src="https://github.com/user-attachments/assets/0f1d782a-5296-4120-b3f1-51636a86e11e" />
+* Are the measured currents in agreement with Kirchhoff’s Current Law? 
+
+The measured currents satisfied Kirchhoff’s Current Law within expected measurement tolerance. The sum of currents leaving the node was approximately equal to the entering current. Small differences are attributed to meter precision limits and resistor tolerance.
+
+Equation:
+
+<img width="175" height="30" alt="Screenshot 2026-02-16 220122" src="https://github.com/user-attachments/assets/0f1d782a-5296-4120-b3f1-51636a86e11e" /> 
+Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law? 
+
+Yes these values also agree with the calculated and Kirchhoff’s Voltage Law. The equation
