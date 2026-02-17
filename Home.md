@@ -82,7 +82,7 @@ Equation:
 
 The calculated total resistor power dissipation was close to the measured source power but not exactly equal. The difference is reasonably explained by resistor tolerance, meter rounding, and small wiring/contact losses. The values are close enough to support conservation of power in the circuit.
 
-### Discussion Question 4: 
+### Discussion Question 4: Thevenin/Norton
 
 * Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values? 
 
