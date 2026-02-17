@@ -18,6 +18,10 @@ Additional measurements were performed to determine Thevenin and Norton equivale
 
 <img width="282" height="292" alt="Screenshot 2026-02-16 212511" src="https://github.com/user-attachments/assets/ebfb5fa8-0b58-41d4-ac0c-4208a77d2589" />
 
+>* Diagram 2:
 
+<img width="563" height="262" alt="Screenshot 2026-02-16 212602" src="https://github.com/user-attachments/assets/b2202421-43bf-4a77-89c0-c7dd5d49da6b" />
 
+>* Diagram 3:
 
+<img width="447" height="291" alt="Screenshot 2026-02-16 212638" src="https://github.com/user-attachments/assets/07be2dd4-9f59-4faf-88c1-bf199673cee6" />
