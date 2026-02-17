@@ -12,6 +12,12 @@ Additional measurements were performed to determine Thevenin and Norton equivale
 
 ## Methods/Tests:
 
+Resistor values were first verified using a digital multimeter before circuit construction. A series circuit was soldered onto a protoboard using the specified resistor values and connected to a regulated DC power supply. Voltage drops across each resistor and total circuit current were measured using proper DMM settings and lead placement.
+
+A second circuit consisting of series-parallel resistor branches was built on a solderless breadboard. Supply voltage was verified to be within tolerance before measurements were taken. Currents through each branch and voltages across each resistor were measured and recorded. The load resistor was then removed to measure open-circuit voltage, short-circuit current, and equivalent resistance for Thevenin/Norton analysis using the procedures defined in the lab manual.
+
+Schematics and circuit drawings were used to guide construction and measurement points.
+
 ### Schematics
 
 > * Diagram 1: 
