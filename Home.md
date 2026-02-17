@@ -58,4 +58,4 @@ Measured and calculated values were then used for KVL, KCL, and power balance ve
 
 Discussion Question 1: Are the measured currents in agreement with Kirchhoff’s Current Law? 
 
-Yes, <img width="150" height="25" alt="Screenshot 2026-02-16 220122" src="https://github.com/user-attachments/assets/0f1d782a-5296-4120-b3f1-51636a86e11e" />
+Yes, <img width="175" height="30" alt="Screenshot 2026-02-16 220122" src="https://github.com/user-attachments/assets/0f1d782a-5296-4120-b3f1-51636a86e11e" />
