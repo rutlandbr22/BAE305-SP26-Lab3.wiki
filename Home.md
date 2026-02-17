@@ -89,9 +89,16 @@ The calculated total resistor power dissipation was close to the measured source
 Calculated Thevenin resistance, open-circuit voltage, and Norton current closely matched the measured values. The small deviations fall within expected component and measurement tolerances, confirming the validity of Thevenin and Norton equivalent circuit theory for the tested network.
 
 Equations: 
+
 <img width="406" height="52" alt="Screenshot 2026-02-16 220226" src="https://github.com/user-attachments/assets/b0fa1ece-2b76-446c-8ef1-4b9788449771" />
+
 <img width="336" height="42" alt="Screenshot 2026-02-16 220416" src="https://github.com/user-attachments/assets/543c817a-69f0-4d39-816d-46a130cf42ff" />
+
 <img width="582" height="48" alt="Screenshot 2026-02-16 220601" src="https://github.com/user-attachments/assets/0a1f8d8e-867b-44bb-bb2c-3dbe4fbe5058" />
+
+## Conclusion 
+
+This lab reinforced practical DC circuit measurement and construction skills while experimentally verifying core circuit laws. Measured values for voltage, current, and equivalent parameters closely matched analytical calculations, supporting the validity of KVL, KCL, and Thevenin/Norton theorems. The exercise also strengthened proper DMM usage, resistor verification, and safe soldering techniques. Overall, the results demonstrated expected circuit behavior within normal component and instrument tolerance ranges.
 
 
 
