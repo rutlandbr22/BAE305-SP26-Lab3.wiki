@@ -78,7 +78,7 @@ Equation:
 
 ### Discussion Question 3: Power
 
-*Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated? 
+* Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated? 
 
 The calculated total resistor power dissipation was close to the measured source power but not exactly equal. The difference is reasonably explained by resistor tolerance, meter rounding, and small wiring/contact losses. The values are close enough to support conservation of power in the circuit.
 
