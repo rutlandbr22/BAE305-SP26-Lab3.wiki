@@ -56,7 +56,7 @@ Measured and calculated values were then used for KVL, KCL, and power balance ve
 
 ## Discussion
 
-### Discussion Question 1: 
+### Discussion Question 1: KCL
 
 * Are the measured currents in agreement with Kirchhoff’s Current Law? 
 
@@ -65,6 +65,33 @@ The measured currents satisfied Kirchhoff’s Current Law within expected measur
 Equation:
 
 <img width="175" height="30" alt="Screenshot 2026-02-16 220122" src="https://github.com/user-attachments/assets/0f1d782a-5296-4120-b3f1-51636a86e11e" /> 
-Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law? 
 
-Yes these values also agree with the calculated and Kirchhoff’s Voltage Law. The equation
+### Discussion Question 2: KVL
+
+* Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law? 
+
+Measured voltage drops were consistent with calculated values using Ohm’s Law and agreed with Kirchhoff’s Voltage Law. The algebraic sum of voltage drops across the loop matched the measured supply voltage within normal experimental error.
+
+Equation: 
+
+<img width="392" height="42" alt="Screenshot 2026-02-16 220158" src="https://github.com/user-attachments/assets/9b971eca-eef5-4046-80b2-76571e60d7f4" />
+
+### Discussion Question 3: Power
+
+*Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated? 
+
+The calculated total resistor power dissipation was close to the measured source power but not exactly equal. The difference is reasonably explained by resistor tolerance, meter rounding, and small wiring/contact losses. The values are close enough to support conservation of power in the circuit.
+
+### Discussion Question 4: 
+
+* Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values? 
+
+Calculated Thevenin resistance, open-circuit voltage, and Norton current closely matched the measured values. The small deviations fall within expected component and measurement tolerances, confirming the validity of Thevenin and Norton equivalent circuit theory for the tested network.
+
+Equations: 
+<img width="406" height="52" alt="Screenshot 2026-02-16 220226" src="https://github.com/user-attachments/assets/b0fa1ece-2b76-446c-8ef1-4b9788449771" />
+<img width="336" height="42" alt="Screenshot 2026-02-16 220416" src="https://github.com/user-attachments/assets/543c817a-69f0-4d39-816d-46a130cf42ff" />
+<img width="582" height="48" alt="Screenshot 2026-02-16 220601" src="https://github.com/user-attachments/assets/0a1f8d8e-867b-44bb-bb2c-3dbe4fbe5058" />
+
+
+
