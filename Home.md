@@ -58,4 +58,4 @@ Measured and calculated values were then used for KVL, KCL, and power balance ve
 
 Discussion Question 1: Are the measured currents in agreement with Kirchhoff’s Current Law? 
 
-Yes, \sum _{ }^{ }I_{total}=0=I_1-I_{\frac{2}{3}}-I_4-I_5
+Yes, <img width="276" height="42" alt="Screenshot 2026-02-16 220122" src="https://github.com/user-attachments/assets/0f1d782a-5296-4120-b3f1-51636a86e11e" />
