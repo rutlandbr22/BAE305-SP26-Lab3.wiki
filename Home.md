@@ -2,6 +2,8 @@
 
 # Basic Circuits
 
+Submitted: February 16, 2026
+
 Tom Beresnyak and Brandon Rutland
 
 ## Introduction
@@ -60,7 +62,7 @@ Measured and calculated values were then used for KVL, KCL, and power balance ve
 
 * Are the measured currents in agreement with Kirchhoff’s Current Law? 
 
-The measured currents satisfied Kirchhoff’s Current Law within expected measurement tolerance. The sum of currents leaving the node was approximately equal to the entering current. Small differences are attributed to meter precision limits and resistor tolerance.
+The measured currents satisfied Kirchhoff’s Current Law within the expected measurement tolerance. The sum of currents leaving the node was approximately equal to the entering current. Small differences are attributed to meter precision limits and resistor tolerance.
 
 Equation:
 
